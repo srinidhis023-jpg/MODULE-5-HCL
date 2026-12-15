@@ -17,10 +17,10 @@ CREATE TABLE Orders (
 );
 
 INSERT INTO Customers VALUES
-(1, 'Arjun', 'Salem'),
+(1, 'Sri', 'Salem'),
 (2, 'Priya', 'Erode'),
-(3, 'Karthik', 'Salem'),
-(4, 'Divya', 'Rasipuram');
+(3, 'Vikram', 'Salem'),
+(4, 'Ameer', 'Rasipuram');
 
 INSERT INTO Orders VALUES
 (101, 1, '2026-11-10', 2500.00),
